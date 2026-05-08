@@ -9,10 +9,8 @@ let nota4 = Number(prompt("Insira o valor da nota4: "));
 
 let media = (nota1 + nota2 + nota3 + nota4) / 4;
 
-// Exibindo a média primeiro
 console.log(`Média: ${media.toFixed(1)}`);
 
-// Lógica de decisão correta:
 if (media > 7) {
     console.log("Situação: Aprovado");
 } else if (media >= 5) {
